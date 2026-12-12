@@ -1,0 +1,9 @@
+[package]
+name = "Rust_2"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clearscreen = "5.0.0"
+polars = { version = "0.55.2", features = ["lazy"] }
+thousands = "0.2.0"
